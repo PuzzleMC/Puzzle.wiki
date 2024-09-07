@@ -1,2 +1,2 @@
-Welcome to the Puzzle wiki!
-This is still WIP, consider using the OptiFine wiki in the meantime
+The Puzzle wiki has moved!  
+Find it over here: [https://www.midnightdust.eu/wiki/puzzle/](https://www.midnightdust.eu/wiki/puzzle/)
